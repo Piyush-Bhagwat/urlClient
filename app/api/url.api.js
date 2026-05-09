@@ -35,3 +35,9 @@ export const updateUrl = async (id, updates) => {
     const response = await client.patch(`/url/${id}`, updates);
     return response.data;
 };
+
+// Get stats for a URL
+export const getUrlStats = async (id) => {
+    const response = await client.get(`/url/${id}/stats`);
+    return response.data;
+};

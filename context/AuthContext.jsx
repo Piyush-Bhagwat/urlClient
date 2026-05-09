@@ -2,7 +2,7 @@
 
 import { createContext, useContext, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { loginUser, registerUser } from "../api/auth.api";
+import { loginUser, registerUser } from "../app/api/auth.api";
 
 const AuthContext = createContext(null);
 

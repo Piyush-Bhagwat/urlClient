@@ -3,12 +3,13 @@ import Header from "@/components/Header";
 import ShortForm from "@/components/ShortForm";
 import ContextProvider from "@/context/context";
 import RecentList from "@/components/RecentList";
+import Navbar from "@/components/Navbar";
 
 export default function Home() {
     return (
         <ContextProvider>
             <div className="container bg-neutral-950 max-w-screen-xl mx-auto">
-                <Header />
+                <Navbar />
 
                 <main className="flex flex-col items-center gap-4">
                     <div className="h-[55vh] flex flex-col items-center justify-center">
